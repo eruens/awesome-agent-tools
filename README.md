@@ -49,6 +49,10 @@ A curated list of tools, platforms, and resources for autonomous AI agents.
 - [OpenAI Functions](https://github.com/openai/openai-node) - OpenAI API with function calling
 - [LangChain Tools](https://python.langchain.com/docs/integrations/tools/) - Integrated tool ecosystem
 
+## Evaluation & Benchmarking
+
+- [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Live-web benchmark for evaluating browser and computer-use agents on 283 everyday tasks across 163 websites, with request interception and five execution-evidence layers.
+
 ## Deployment & Infrastructure
 
 - [Docker](https://github.com/docker) - Container runtime for agent deployment
