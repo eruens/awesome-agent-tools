@@ -40,6 +40,7 @@ A curated list of tools, platforms, and resources for autonomous AI agents.
 ## MCP Servers
 
 - [OpenCode MCP](https://github.com/opencode-ai/opencode) - MCP server for code generation
+- [Agent QA](https://github.com/vostride/agent-qa) - Application QA MCP server for natural-language web and mobile regression tests with persistent test memory
 - [@anthropics/mcp-server](https://github.com/anthropics/mcp-server) - Anthropic's MCP reference server
 - [@modelcontextprotocol/server-everything](https://github.com/modelcontextprotocol/servers) - Reference MCP server implementations
 
