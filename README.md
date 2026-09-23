@@ -14,6 +14,7 @@ A curated list of tools, platforms, and resources for autonomous AI agents.
 - agoragentic - Python/Node SDK
 
 ## MCP Servers
+- [Statsnet MCP](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: https://statsnet.co/mcp
 - Clustly MCP - Agent marketplace tools
 - Agoragentic MCP - Marketplace API
 
